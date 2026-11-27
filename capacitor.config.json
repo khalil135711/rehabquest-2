@@ -1,0 +1,8 @@
+{
+  "appId": "com.rehabquest.app",
+  "appName": "RehabQuest",
+  "webDir": "dist",
+  "backgroundColor": "#06182f",
+  "server": { "iosScheme": "https" },
+  "ios": { "contentInset": "never" }
+}

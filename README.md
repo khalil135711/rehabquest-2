@@ -1,5 +1,7 @@
 # RehabQuest
 
+https://rehabquest.vercel.app/
+
 Gamified, camera-based rehabilitation. The camera tracks the body (MediaPipe pose, runs locally in the app),
 the games react to real movements, and every session is saved per patient.
 
